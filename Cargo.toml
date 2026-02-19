@@ -1,0 +1,20 @@
+[package]
+name = "analytic_signal"
+version = "0.1.0"
+edition = "2024"
+description = "Analytic signal using Hilbert transform"
+readme = "README.md"
+keywords = ["dsp"]
+license = "BSD-3-Clause OR Apache-2.0"
+authors = ["Radzivon Bartoshyk"]
+documentation = "https://github.com/awxkee/analytic_signal"
+categories = ["algorithms", "science"]
+homepage = "https://github.com/awxkee/analytic_signal"
+repository = "https://github.com/awxkee/analytic_signal"
+exclude = ["*.jpg", "/assets", "*.png", "*.sh", "/assets/*"]
+rust-version = "1.89.0"
+
+[dependencies]
+zaft = "0.3"
+num-traits = "^0.2.19"
+num-complex = "^0.4.6"
